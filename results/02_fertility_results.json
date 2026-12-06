@@ -1,0 +1,20 @@
+{
+  "n_passages": {
+    "urd_Arab": 488,
+    "urd_Latn": 488
+  },
+  "tokens_per_word": {
+    "xlm-roberta-base": {
+      "urdu_script": 1.36,
+      "roman_urdu": 1.88
+    },
+    "gpt2": {
+      "urdu_script": 6.1,
+      "roman_urdu": 2.26
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "urdu_script": 3.16,
+      "roman_urdu": 2.16
+    }
+  }
+}
