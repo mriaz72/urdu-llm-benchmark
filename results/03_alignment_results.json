@@ -1,0 +1,117 @@
+{
+  "rows_matched": 900,
+  "answer_agreement": 900,
+  "token_ratio": {
+    "xlm-roberta-base": {
+      "total_urdu": 66282,
+      "total_roman": 91231,
+      "median_ratio_roman_over_urdu": 1.38
+    },
+    "gpt2": {
+      "total_urdu": 296385,
+      "total_roman": 109610,
+      "median_ratio_roman_over_urdu": 0.37
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "total_urdu": 153480,
+      "total_roman": 104875,
+      "median_ratio_roman_over_urdu": 0.69
+    }
+  },
+  "over_512": {
+    "urdu_script": [
+      0,
+      3600
+    ],
+    "roman_urdu": [
+      8,
+      3600
+    ]
+  },
+  "top40": {
+    "urdu_script": [
+      "کے",
+      "کی",
+      "میں",
+      "سے",
+      "اور",
+      "کو",
+      "کا",
+      "پر",
+      "ہے۔",
+      "اس",
+      "نے",
+      "ایک",
+      "ہے",
+      "کہ",
+      "یہ",
+      "ہیں۔",
+      "ہیں",
+      "جو",
+      "کرنے",
+      "یا",
+      "وہ",
+      "کیا",
+      "ہے،",
+      "بھی",
+      "طور",
+      "ان",
+      "نہیں",
+      "کر",
+      "زیادہ",
+      "لئے",
+      "آپ",
+      "ہو",
+      "بہت",
+      "کرتے",
+      "جس",
+      "ہیں،",
+      "والے",
+      "ساتھ",
+      "تک",
+      "اپنے"
+    ],
+    "roman_urdu": [
+      "key",
+      "kee",
+      "say",
+      "mein",
+      "aur",
+      "kaa",
+      "ko",
+      "hay.",
+      "nay",
+      "hay",
+      "parr",
+      "mean",
+      "eek",
+      "hain.",
+      "hain",
+      "liye",
+      "karnay",
+      "iss",
+      "our",
+      "yaa",
+      "yeah",
+      "keh",
+      "kiya",
+      "hay,",
+      "bhee",
+      "nahein",
+      "woh",
+      "jo",
+      "uss",
+      "kehh",
+      "ziyadah",
+      "aap",
+      "tor",
+      "kartay",
+      "purr",
+      "hain,",
+      "ho",
+      "jis",
+      "karr",
+      "waale"
+    ]
+  }
+}
