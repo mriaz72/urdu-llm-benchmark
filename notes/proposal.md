@@ -60,4 +60,4 @@ Formal transliteration is not natural Roman Urdu; Belebele's provided Roman Urdu
 - Tabassum, et al. (2026). UrduMMLU: A Massive Multitask Benchmark for Urdu Language Understanding. arXiv:2606.07167.
 - Zhu, et al. (2024). Multilingual Large Language Models: A Systematic Survey. arXiv:2411.11072.
 
-*Check each reference's venue, authors, and page numbers against its own page before submitting.*
+
